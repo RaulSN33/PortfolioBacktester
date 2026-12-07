@@ -121,3 +121,5 @@ class NaiveBacktest(StrategyBacktest):
         # Adjust layout to prevent overlap
         plt.tight_layout(rect=[0, 0, 1, 0.95])
         plt.show()
+
+        return fig, axes
